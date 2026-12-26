@@ -1,6 +1,6 @@
 cask "rusticpdf" do
-  version "0.6.2"
-  sha256 "4eabd87450f233ca04072de1475dc5e84ec9237b61843972ab0ce809bc8b9d78"
+  version "0.6.4"
+  sha256 "6ff5c680ab83f96b84ed63c9285e82e47f431ae9e9a437b6f49cb48b69a4501e"
 
   url "https://github.com/cyber655/rusticpdf/releases/download/v#{version}/RusticPDF-#{version}-macos-arm64.dmg"
   name "RusticPDF"
